@@ -1,4 +1,4 @@
-/* Outil musique OneClient — engine.js — v2.5 — 2026-12-24 */
+/* Outil musique OneClient — engine.js — v2.6 — 2026-12-24 */
 /* ===== Moteur v2 : fonctions pures, testables sans navigateur ===== */
 const DAY = 864e5, WEEK = 7 * DAY;
 const ENGINE_DEFAULTS = {

@@ -19,6 +19,8 @@ jobs:
         run: node tests/engine-check.mjs
       - name: Construction de la page
         run: python3 build.py
+      - name: La page publiée est celle des sources
+        run: test -z "$(git status --porcelain public)" || { echo "::error::public/index.html n'est pas à jour, lancer python3 build.py et l'ajouter au commit"; exit 1; }
       - name: Installation de Playwright (sans télécharger de navigateur)
         run: npm install
         env:

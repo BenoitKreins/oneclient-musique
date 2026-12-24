@@ -1,6 +1,6 @@
 // Tests de l'interface avec des fichiers fictifs uniquement (aucune donnée personnelle). Lancer après « python3 build.py ».
 const { chromium } = require('playwright'); const path = require('path');
-const root = path.join(__dirname, '..'), fx = n => path.join(__dirname, 'fixtures', n), URL = 'file://' + path.join(root, 'dist', 'page.html');
+const root = path.join(__dirname, '..'), fx = n => path.join(__dirname, 'fixtures', n), URL = 'file://' + path.join(root, 'public', 'index.html');
 const res = []; const rec = (id, name, ok, d = '') => res.push({ id, name, ok, d });
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--headless=new'] }); const p = await (await b.newContext({ viewport: { width: 1280, height: 900 }, timezoneId: 'Europe/Brussels' })).newPage();

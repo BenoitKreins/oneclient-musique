@@ -1,4 +1,4 @@
-/* Outil musique OneClient — ui.js — v2.5 — 2026-12-24 */
+/* Outil musique OneClient — ui.js — v2.6 — 2026-12-24 */
 /* ===== Page ===== */
 /* Prix relevés en Belgique en octobre 2026 (TEXTE : à mettre à jour avec la note sous les réglages). null = prix à indiquer. */
 const SERVICES = { "Spotify Premium": 13.99, "Apple Music": 11.99, "YouTube Music": 10.99, "YouTube Premium": 13.99, "Deezer Premium": 11.99, "Amazon Music Unlimited": 12.14, "Autre service": null };
@@ -496,8 +496,8 @@ if (typeof document !== "undefined") {
 
     // Pied : l'invitation à faire le test
     font(26, 700); text("Fais le test avec tes propres données :", PX, H - 92, C.accent);
-    const lw = g.measureText("Fais le test avec tes propres données : ").width; text("oneclient.be/outils/musique", PX + lw, H - 92, C.accent);
-    g.fillStyle = C.accent; g.fillRect(PX + lw, H - 86, g.measureText("oneclient.be/outils/musique").width, 2);
+    const lw = g.measureText("Fais le test avec tes propres données : ").width; text("apps.oneclient.be/musique", PX + lw, H - 92, C.accent);
+    g.fillStyle = C.accent; g.fillRect(PX + lw, H - 86, g.measureText("apps.oneclient.be/musique").width, 2);
     font(20); text("Outil gratuit de OneClient. Le calcul se fait sur ton appareil : tes données ne sont envoyées nulle part.", PX, H - 52, C.ink);
     return cv;
   }
@@ -680,7 +680,7 @@ if (typeof document !== "undefined") {
   $("cardMake").addEventListener("click", makeCard);
   // Partager : le menu de partage de l'appareil si possible, sinon l'image copiée, sinon le téléchargement.
   $("cardShare").addEventListener("click", async () => {
-    try { await navigator.share({ files: [state.cardFile], title: "Abonnement ou achat ?", text: "Mon analyse : oneclient.be/outils/musique" }); } catch (e) { /* partage annulé */ }
+    try { await navigator.share({ files: [state.cardFile], title: "Abonnement ou achat ?", text: "Mon analyse : apps.oneclient.be/musique" }); } catch (e) { /* partage annulé */ }
   });
   /* Les graphiques se dessinent à la largeur réelle : on les redessine quand leur bloc s'ouvre. */
   function redrawCharts() {

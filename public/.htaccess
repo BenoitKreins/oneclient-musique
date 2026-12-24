@@ -1,0 +1,12 @@
+# Outil musique OneClient : règles du serveur (Hostinger). Copié avec index.html dans le dossier musique du site.
+Options -Indexes
+AddDefaultCharset utf-8
+DirectoryIndex index.html
+
+# Sécurité : le navigateur n'a le droit d'ouvrir aucune connexion depuis cette page.
+# Le fichier du visiteur ne peut donc partir nulle part, même par erreur ou si un script étranger s'y glissait.
+# Pas de <IfModule> : si le serveur ne sait pas poser ces en-têtes, la page doit tomber en erreur, pas s'ouvrir sans protection.
+Header always set Content-Security-Policy "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'"
+Header always set Referrer-Policy "same-origin"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Cache-Control "no-cache"
