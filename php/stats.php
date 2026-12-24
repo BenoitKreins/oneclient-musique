@@ -1,5 +1,5 @@
 <?php
-// Outil musique OneClient v2.4 du 2026-11-11
+// Outil musique OneClient v2.5 du 2026-12-24
 // Page privée des visites, réservée aux administrateurs du WordPress de oneclient.be.
 // Ouvrez https://oneclient.be/outils/musique/stats.php : si vous n'êtes pas connecté, WordPress demande votre identifiant,
 // puis vous ramène ici. Aucune clé à retenir ni à mettre dans l'adresse.

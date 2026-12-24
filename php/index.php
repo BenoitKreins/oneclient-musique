@@ -1,5 +1,5 @@
 <?php
-// Outil musique OneClient v2.4 du 2026-11-11
+// Outil musique OneClient v2.5 du 2026-12-24
 // Compteur de visites, côté serveur uniquement.
 // N'enregistre que la date et un nombre : ni adresse IP, ni cookie, rien sur l'appareil du visiteur.
 $fichier = __DIR__ . '/donnees/visites.csv';

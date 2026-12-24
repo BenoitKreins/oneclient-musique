@@ -1,4 +1,4 @@
-/* Outil musique OneClient — ui.js — v2.4 — 2026-11-11 */
+/* Outil musique OneClient — ui.js — v2.5 — 2026-12-24 */
 /* ===== Page ===== */
 /* Prix relevés en Belgique en octobre 2026 (TEXTE : à mettre à jour avec la note sous les réglages). null = prix à indiquer. */
 const SERVICES = { "Spotify Premium": 13.99, "Apple Music": 11.99, "YouTube Music": 10.99, "YouTube Premium": 13.99, "Deezer Premium": 11.99, "Amazon Music Unlimited": 12.14, "Autre service": null };
